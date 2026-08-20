@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6c3ba5">
+  <meta name="description" content="Join us to celebrate Ayra's first birthday on 19 September 2026.">
+  <meta property="og:title" content="Ayra is Turning One!">
+  <meta property="og:description" content="A fairy-tale first birthday celebration · 19 September 2026 · 7:30 PM onwards">
+  <meta property="og:type" content="website">
+  <title>Ayra is Turning One!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --plum:#40205f; --violet:#7442a5; --lilac:#c7a8e8; --mist:#f7f0ff; --white:#fff; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; color:var(--plum); background:#eee5f7; font-family:"Nunito",sans-serif; }
+    .invite { position:relative; width:min(100%,760px); min-height:100svh; margin:auto; overflow:hidden; background:linear-gradient(rgba(247,240,255,.32),rgba(247,240,255,.62)),url("assets/fairy-hero.png") center top/cover fixed; box-shadow:0 0 70px rgba(57,25,85,.25); }
+    .invite::after { content:""; position:fixed; inset:0; pointer-events:none; background-image:radial-gradient(circle,#fff 0 1px,transparent 1.8px); background-size:43px 43px; opacity:.25; animation:twinkle 4s ease-in-out infinite alternate; }
+    @keyframes twinkle { to { opacity:.65; transform:translateY(-6px); } }
+    section { position:relative; z-index:1; padding:34px 22px; text-align:center; }
+    .countdown-wrap { min-height:100svh; display:flex; flex-direction:column; justify-content:center; background:linear-gradient(180deg,rgba(54,25,82,.16),rgba(57,25,86,.55)); color:white; text-shadow:0 2px 15px rgba(33,10,54,.55); }
+    .eyebrow { margin:0 0 10px; text-transform:uppercase; letter-spacing:.3em; font-size:.72rem; font-weight:800; }
+    h1 { margin:0; font-family:"Great Vibes",cursive; font-size:clamp(4.6rem,18vw,8.5rem); font-weight:400; line-height:.84; }
+    .turning { margin:14px 0 26px; font:600 clamp(1.5rem,5.5vw,2.7rem)/1.1 "Cormorant Garamond",serif; letter-spacing:.08em; }
+    .timer { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; width:min(100%,600px); margin:0 auto; }
+    .unit { padding:15px 4px 12px; border:1px solid rgba(255,255,255,.6); border-radius:18px; background:rgba(70,30,105,.34); backdrop-filter:blur(8px); box-shadow:inset 0 1px rgba(255,255,255,.4),0 8px 24px rgba(33,10,54,.16); }
+    .unit strong { display:block; font:700 clamp(1.7rem,8vw,3.5rem)/1 "Cormorant Garamond",serif; }
+    .unit span { display:block; margin-top:5px; font-size:clamp(.56rem,2vw,.72rem); letter-spacing:.14em; text-transform:uppercase; }
+    .scroll { position:absolute; bottom:24px; left:50%; transform:translateX(-50%); color:white; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; }
+    .scroll::after { content:"↓"; display:block; font-size:1.5rem; animation:bob 1.6s infinite; }
+    @keyframes bob { 50% { transform:translateY(7px); } }
+    .details { margin:36px 18px 60px; padding:55px 22px 48px; background:rgba(255,255,255,.86); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,.9); border-radius:150px 150px 28px 28px; box-shadow:0 18px 50px rgba(66,29,96,.2); }
+    .star { color:#9a6dc4; font-size:1.1rem; letter-spacing:.5em; padding-left:.5em; }
+    h2 { margin:10px 0 5px; font:600 clamp(2.4rem,9vw,4.5rem)/.95 "Cormorant Garamond",serif; }
+    .one { font:400 clamp(5.8rem,22vw,10rem)/.8 "Great Vibes",cursive; color:var(--violet); }
+    .intro { max-width:480px; margin:25px auto 30px; font:600 1.08rem/1.7 "Cormorant Garamond",serif; }
+    .detail-row { display:grid; grid-template-columns:50px 1fr; gap:10px; align-items:center; width:min(100%,470px); margin:12px auto; padding:13px 18px; text-align:left; border-radius:16px; background:linear-gradient(90deg,#f4e9ff,#fff); }
+    .icon { font-size:1.5rem; text-align:center; }
+    .label { display:block; color:#8b689f; font-size:.65rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    .value { display:block; margin-top:2px; font-family:"Cormorant Garamond",serif; font-size:1.18rem; font-weight:700; }
+    .closing { margin:30px 0 0; font:400 2rem/1 "Great Vibes",cursive; color:var(--violet); }
+    .calendar { display:inline-block; margin-top:24px; padding:13px 22px; border-radius:999px; background:var(--violet); color:white; font-size:.8rem; font-weight:800; letter-spacing:.08em; box-shadow:0 8px 20px rgba(67,29,100,.25); }
+    footer { position:relative; z-index:1; padding:22px; text-align:center; color:white; background:rgba(55,25,81,.72); font:600 .8rem "Nunito",sans-serif; letter-spacing:.08em; }
+    @media (max-width:440px) { section{padding-inline:14px}.details{margin-inline:10px;padding-inline:14px}.timer{gap:5px}.unit{border-radius:13px}.detail-row{padding-inline:10px} }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after{animation:none!important;scroll-behavior:auto!important}.invite{background-attachment:scroll} }
+  </style>
+</head>
+<body>
+  <main class="invite">
+    <section class="countdown-wrap" aria-labelledby="title">
+      <p class="eyebrow">A little magic is on the way</p>
+      <h1 id="title">Ayra</h1>
+      <p class="turning">IS TURNING ONE</p>
+      <div class="timer" id="countdown" aria-label="Countdown to Ayra's birthday">
+        <div class="unit"><strong id="days">00</strong><span>Days</span></div>
+        <div class="unit"><strong id="hours">00</strong><span>Hours</span></div>
+        <div class="unit"><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div class="unit"><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="scroll">The invitation</p>
+    </section>
+
+    <section class="details">
+      <div class="star" aria-hidden="true">✦ ✧ ✦</div>
+      <h2>Our little fairy is</h2>
+      <div class="one">One</div>
+      <p class="intro">With a sprinkle of pixie dust and a flutter of tiny wings, please join us for Ayra’s magical first birthday celebration.</p>
+
+      <div class="detail-row"><span class="icon" aria-hidden="true">🗓️</span><div><span class="label">Date</span><span class="value">Saturday, 19 September 2026</span></div></div>
+      <div class="detail-row"><span class="icon" aria-hidden="true">✨</span><div><span class="label">Time</span><span class="value">7:30 PM onwards</span></div></div>
+      <div class="detail-row"><span class="icon" aria-hidden="true">🧚</span><div><span class="label">Venue</span><span class="value">Sufiana, Ashok Vihar</span></div></div>
+
+      <a class="calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ayra%27s+First+Birthday&dates=20260919T140000Z/20260919T173000Z&details=Join+us+for+Ayra%27s+magical+first+birthday+celebration!&location=Sufiana%2C+Ashok+Vihar" target="_blank" rel="noopener">ADD TO CALENDAR</a>
+      <p class="closing">We can’t wait to celebrate with you!</p>
+    </section>
+    <footer>19 · 09 · 2026 &nbsp; ✦ &nbsp; AYRA TURNS ONE</footer>
+  </main>
+  <script>
+    const party = new Date("2026-09-19T19:30:00+05:30");
+    const ids = ["days","hours","minutes","seconds"];
+    function updateCountdown() {
+      const distance = party.getTime() - Date.now();
+      if (distance <= 0) {
+        document.getElementById("countdown").innerHTML = '<div class="unit" style="grid-column:1/-1"><strong>It’s party time!</strong><span>Ayra is one today</span></div>';
+        clearInterval(clock); return;
+      }
+      const values = [Math.floor(distance/86400000),Math.floor(distance/3600000)%24,Math.floor(distance/60000)%60,Math.floor(distance/1000)%60];
+      ids.forEach((id,i) => document.getElementById(id).textContent = String(values[i]).padStart(2,"0"));
+    }
+    updateCountdown();
+    const clock = setInterval(updateCountdown,1000);
+  </script>
+</body>
+</html>
+
